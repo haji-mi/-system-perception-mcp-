@@ -1,0 +1,5 @@
+mcp
+dxcam
+opencv-python
+pywin32
+uiautomation
